@@ -4,9 +4,26 @@
 
 # Dashboard Konflik di Indonesia 2 April 2019-1 April 2022: ACLED Data Study
 
-Abstrak— Indonesia telah melalui jalan yang sulit untuk menjadi negaranya sendiri. Dalam perjalanannya, ia sering terperosok ke dalam jurang konflik kekerasan, yang banyak di antaranya belum selesai, dan yang pernah berakhir terus mempengaruhi bangsa Indonesia saat ini dengan akibat yang mengerikan. Seperti pada tahun 1945-1950, dengan bantuan PBB, Indonesia keluar sebagai pemenang dari perang kemerdekaan melawan Belanda. Pembunuhan massal komunis dan Tionghoa pada tahun 1965-1966. Perang di Timor Timur (atau pendudukan Timor Timur) yang terjadi pada tahun 1975-1999. Dari masa ke masa terjadinya peristiwa konflik, maka dari itu kebutuhan akan data semakin meningkat untuk menganalisis konflik yang terjadi di negara Indonesia. Salah satu data open source yang bisa digunakan adalah data ACLED (The Armed Conflict Location & Event Data Project). ACLED mengkodekan tindakan pemberontak, pemerintah, dan milisi di negara-negara yang tidak stabil, menentukan lokasi dan tanggal pasti peristiwa pertempuran, pengalihan kendali militer, pendirian markas, kekerasan sipil, dan kerusuhan. Data ACLED akan digunakan untuk mengkaji konflik dan bentuk kekerasan dalam aktivitas politik di Indonesia pada tahun 2 April 2019-1 April 2022. Visualisasi hasil analisis data diunggah ke GitHub dan Tableau Public serta dilakukan evaluasi terhadap dashboard visualisasi.
+**Abstrak**— 
+Indonesia telah melalui jalan yang sulit untuk menjadi negaranya sendiri. Dalam perjalanannya, ia sering terperosok ke dalam jurang konflik kekerasan, yang banyak di antaranya belum selesai, dan yang pernah berakhir terus mempengaruhi bangsa Indonesia saat ini dengan akibat yang mengerikan. Seperti pada tahun 1945-1950, dengan bantuan PBB, Indonesia keluar sebagai pemenang dari perang kemerdekaan melawan Belanda. Pembunuhan massal komunis dan Tionghoa pada tahun 1965-1966. Perang di Timor Timur (atau pendudukan Timor Timur) yang terjadi pada tahun 1975-1999. Dari masa ke masa terjadinya peristiwa konflik, maka dari itu kebutuhan akan data semakin meningkat untuk menganalisis konflik yang terjadi di negara Indonesia. Salah satu data open source yang bisa digunakan adalah data ACLED (The Armed Conflict Location & Event Data Project). ACLED mengkodekan tindakan pemberontak, pemerintah, dan milisi di negara-negara yang tidak stabil, menentukan lokasi dan tanggal pasti peristiwa pertempuran, pengalihan kendali militer, pendirian markas, kekerasan sipil, dan kerusuhan. Data ACLED akan digunakan untuk mengkaji konflik dan bentuk kekerasan dalam aktivitas politik di Indonesia pada tahun 2 April 2019-1 April 2022. Visualisasi hasil analisis data diunggah ke GitHub dan Tableau Public serta dilakukan evaluasi terhadap dashboard visualisasi.
 
-### Pengolahan Data
+## I.	PENDAHULUAN
+
+Latar Belakang
+
+Ada banyak penyebab utama dari konflik, seperti adanya perbedaan pendapat individu serta perbedaan latar belakang kebudayaan sehingga membentuk pribadi-pribadi yang berbeda. Aktivitas politik, bentuk dan intensitasnya, dapat bercerita banyak tentang keadaan masyarakat dan negara yang diteliti. Misalnya, diketahui bahwa di negara-negara demokratis, sebagai suatu peraturan, ada lebih banyak protes daripada di negara-negara otoriter, tetapi mereka lebih jarang disertai dengan korban manusia.
+Maka dari itu, kebutuhan akan data peristiwa semakin meningkat untuk menganalisis konflik yang terjadi di negara Indonesia. Salah satu data yang bisa digunakan adalah data ACLED (The Armed Conflict Location & Event Data Project). ACLED adalah sumber data dan analisis real-time dengan kualitas tertinggi dan paling banyak digunakan tentang kekerasan dan protes politik di seluruh dunia. ACLED mengkodekan tanggal, aktor, lokasi, korban jiwa, dan jenis semua kekerasan politik yang dilaporkan dan peristiwa demonstrasi di lebih dari 150 negara dan wilayah secara real-time. Data dikumpulkan dan dianalisis oleh tim peneliti yang berbasis di seluruh dunia. ACLED dipimpin oleh pendiri dan Direktur Eksekutif Prof. Clionadh Raleigh, Profesor Kekerasan Politik dan Geografi di University of Sussex, dan dioperasikan oleh Direktur Riset Dr. Roudabeh Kishi dan Direktur Program Olivia Russell. Pada tahun 2020, ACLED telah mencatat hampir satu juta peristiwa individu di Afrika, Timur Tengah, Amerika Latin & Karibia, Asia Timur, Asia Selatan, Asia Tenggara, Asia Tengah & Kaukasus, dan Eropa Tenggara & Timur & Balkan. 
+ACLED memiliki setidaknya empat keuntungan: 
+1.	Data dapat digabungkan ke tingkat yang diinginkan untuk analisis.
+2.	Jenis peristiwa konflik (misalnya pertempuran atau kekerasan sipil) dapat dianalisis secara terpisah atau bersama-sama.
+3.	Aktor dalam konflik dapat dikelompokkan atau dianalisis secara terpisah.
+4.	Dinamika klaster perang nasional atau regional dapat disikapi bersama.
+
+
+## II.	METODOLOGI
+
+
+### **Pengolahan Data**
 ACLED adalah sumber data dan analisis real-time dengan kualitas tertinggi dan paling banyak digunakan tentang kekerasan dan protes politik di seluruh dunia. ACLED mengkodekan tanggal, aktor, lokasi, korban jiwa, dan jenis semua kekerasan politik yang dilaporkan dan peristiwa demonstrasi di lebih dari 150 negara, salah satunya negara Indonesia, secara real-time. Data yang digunakan tidak memerlukan preprocessing, karena data sudah di preprocessing dengan baik. Terdapat 6 visualisasi data, yaitu:
 1.	Peta Provinsi dengan variabel data nama Provinsi dan total kejadian di provinsi yang dipilih.
 2.	Peta  Latitude dan Longitude dengan variabel data Latitude dan Longitude tempat kejadian terjadi serta event apa yang terjadi.
@@ -14,6 +31,8 @@ ACLED adalah sumber data dan analisis real-time dengan kualitas tertinggi dan pa
 4.	Grafik Sunburst dengan variabel detail kejadian, detail kejadian dan pihak terkait
 5.	Grafik Word Cloud dengan variabel pihak yang terkait dan total kejadian
 6.	Grafik Batang sumber berita dengan variabel sumber dan total kejadian
+
+## III.	HASIL DAN PEMBAHASAN
 
 ### Hasil Dashboard
 
@@ -26,6 +45,8 @@ ACLED adalah sumber data dan analisis real-time dengan kualitas tertinggi dan pa
 
 
 ![Story 2 (2)](https://user-images.githubusercontent.com/83637012/174704951-e639dabf-c446-44b9-9b9e-80b408cb7643.png)
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -658,7 +679,7 @@ href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="List Table 7 Colorful Accent 6"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -781,7 +802,7 @@ ol
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -810,11 +831,6 @@ normal'><span lang=IN style='mso-ansi-language:IN'>Evaluasi<o:p></o:p></span></b
 
 <p class=MsoBodyText><span lang=IN style='mso-ansi-language:IN'>Hasil Evaluasi <o:p></o:p></span></p>
 
-<p class=tablehead style='margin-left:0cm;text-indent:0cm;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='mso-fareast-font-family:"Times New Roman"'><span style='mso-list:Ignore'>TABLE
-I. <span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>T<span lang=IN style='mso-ansi-language:IN'>abel
-hasil evaluasi visualisasi</span><o:p></o:p></p>
 
 
 
@@ -1471,7 +1487,7 @@ href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="List Table 7 Colorful Accent 6"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -1594,7 +1610,7 @@ ol
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -1615,41 +1631,18 @@ ul
 <![endif]-->
 </head>
 
-<body lang=EN-US style='tab-interval:36.0pt'>
-<!--StartFragment-->
 
-<p class=MsoBodyText style='text-indent:0cm'><b style='mso-bidi-font-weight:
-normal'><span lang=IN style='mso-ansi-language:IN'>Evaluasi<o:p></o:p></span></b></p>
+**Publikasi **
 
-<p class=MsoBodyText><span lang=IN style='mso-ansi-language:IN'>Hasil Evaluasi <o:p></o:p></span></p>
-
-<p class=tablehead style='margin-left:0cm;text-indent:0cm;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='mso-fareast-font-family:"Times New Roman"'><span style='mso-list:Ignore'>TABLE
-I. <span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>T<span lang=IN style='mso-ansi-language:IN'>abel
-hasil evaluasi visualisasi</span><o:p></o:p></p>
+Hasil dashboard dan analisis visualisasi akan di unggah di Tableau Public, pada link dibawah ini: 
+Tableau Public: https://public.tableau.com/app/profile/renata.putri.henessa/viz/UAS_16541588366490/Story2#1
 
 
+## IV.	KESIMPULAN
 
-Assessment area | Metrics | Mean Metrics | Mean Assessment area
--- | -- | -- | --
-Visual impact | Eye pleasing | 3.75 | 3.75
-Overall performance | Easy to understand | 4 | 4.125
-  | User-friendly | 4.25 |  
-Overall design style | Informative | 4 | 3.875
-  | Intuitive | 3.75 |  
-Information quality | Usefulness | 4.25 | 4.125
-  | Comprehensiveness | 4 |  
-Visual representation model | Comparison ability | 3.5 | 3.875
-  | Representation style | 4.25 |  
-Information presentation model | Pre-knowledge required | 4.25 | 4.25
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
-
+Berdasarkan hasil dan pembahasan terkait pembuatan Dashboard Konflik di Indonesia 2 April 2019-1 April 2022: ACLED Data Study, dapat disimpulkan sebagai berikut:
+1.	Metode analisis yang digunakan pada peneltian ini adalah analisis deskriptif dan analisis eksploratif. Dalam Dashboard Konflik di Indonesia dapat dilakukan analisis tersebut. Dimisalkan contoh pembahasan provinsi Papua dibandingkan dengan provinsi DKI Jakarta. Pada provinsi Papua dan DKI Jakarta, sama sama mempunyai kejadian protest paling banyak. Tetapi pada analisis selanjutnya, pada provinsi Papua yang paling banyak yaitu Battles (peperangan), sedangkan pada provinsi DKI Jakarta yaitu Riots (kerusuhan). Dapat disimpulkan bahwa karakteristik konfik setiap provinsi akan berbeda-beda.
+2.	Jika dianalisis lebih lanjut dengan filter setiap bulan dan tahun, akan ada karakteristik konflik tertentu pada bulan dan tahun tertentu serta maka akan berbeda-beda pula karakteristik konflik yang terjadi setiap provinsi.
+3.	Evaluasi akan dilakukan terhadap mahasiswa jurusan Ilmu Pemerintahan, Hubungan Internasioanal dan jurusan Ilmu Hukum. Didapatkan hasil keseluruhan evaluasi dengan nilai rata rata yaitu 4.
 
 
